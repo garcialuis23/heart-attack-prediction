@@ -390,7 +390,7 @@ Este es un proyecto académico personal, pero las sugerencias son bienvenidas:
 
 - GitHub: [@garcialuis23](https://github.com/garcialuis23)
 - Proyecto: Predicción de Enfermedad Cardíaca
-- Contexto: Competición Kaggle - Machine Learning 2025
+- Contexto: Competición Kaggle - Machine Learning 2026
 
 ## 📄 Licencia
 
